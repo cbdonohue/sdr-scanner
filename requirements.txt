@@ -1,0 +1,12 @@
+# Core SDR interface
+pyrtlsdr>=0.2.92
+
+# DSP
+numpy>=1.24.0
+
+# Spectrum plotting (optional – only needed for --plot)
+matplotlib>=3.7.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
